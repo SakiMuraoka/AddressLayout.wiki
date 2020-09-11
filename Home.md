@@ -1,9 +1,10 @@
 Welcome to the AddressLayout wiki!
 
 # 規格
+## 仕様
 名前の区切りは[,]区切り
 
-
+## データ定義
 ### 封筒タイプ
 * id: Int
 * envelopeTypeName: String
