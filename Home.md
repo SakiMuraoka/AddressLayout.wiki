@@ -1,7 +1,32 @@
 Welcome to the AddressLayout wiki!
 
 # 規格
-### 封筒タイプJson
+### 封筒タイプ
 * id: Int
 * envelopeTypeName: String
-* Image: image
+* image: Image
+
+### Log
+* id: Int
+* sender: Information
+* receiver: Information
+* envelopeType: String
+* dates: Dates
+
+### Information
+address: Address
+name: String
+
+### Dates
+year: Int
+month: Int
+date: Int
+
+### Address
+prefecture: String
+city: String
+number1: Int
+number2: Int
+number3: Int
+building: String
+roomNumber: Int
