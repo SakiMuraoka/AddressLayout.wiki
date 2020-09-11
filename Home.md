@@ -18,19 +18,21 @@ Welcome to the AddressLayout wiki!
 * dates: Dates
 
 ### Information
-address: Address
-name: String
+* address: Address
+* name: String
 
 ### Dates
-year: Int
-month: Int
-date: Int
+* year: Int
+* month: Int
+* date: Int
 
 ### Address
-prefecture: String
-city: String
-number1: Int
-number2: Int
-number3: Int
-building: String
-roomNumber: Int
+* zipcode: Int
+* prefecture: String
+* city: String
+* region: String
+* number1: Int
+* number2: Int
+* number3: Int
+* building: String
+* roomNumber: Int
