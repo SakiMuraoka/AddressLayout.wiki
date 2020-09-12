@@ -8,7 +8,9 @@ Welcome to the AddressLayout wiki!
 ### 封筒タイプ
 * id: Int
 * envelopeTypeName: String
-* image: Image
+* iconImageName: String
+* previewImageName: String
+* previewReverseImageName: String
 
 ### Log
 * id: Int
