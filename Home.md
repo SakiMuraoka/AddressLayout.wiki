@@ -22,6 +22,7 @@ Welcome to the AddressLayout wiki!
 ### Information
 * address: Address
 * name: String
+* isOrganization: Bool
 
 ### Dates
 * year: Int
